@@ -1,0 +1,6 @@
+out/
+results/*.csv
+results/graphs/
+*.sca
+*.vec
+*.vci
